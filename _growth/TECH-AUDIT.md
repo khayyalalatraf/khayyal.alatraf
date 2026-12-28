@@ -2,6 +2,11 @@
 
 الأداة: `python3 -I _growth/tools/tech-audit.py .` من جذر المستودع. تفحص: العنوان وطوله، الوصف وطوله (70–160)، canonical، عدد h1، alt للصور، صحة JSON-LD، التغطية في sitemap والروابط الميتة فيه، الروابط الداخلية المكسورة، روابط واتساب بلا نص معبأ.
 
+## 2026-12-28 (main عند a6be519 — وكيل النمو)
+- 79 صفحة، 76 رابطاً في sitemap. لا ملاحظة على صفحة مفهرسة. المقصودة فقط: 404 وpromo-post وpromo-story ورابط كتالوج wa.me/c.
+- النص الظاهر: لا «حراج» ولا «توثيق ذاتي» ولا «شريكنا/لدينا شريك» ولا «حي العليا» (الأخير في JSON-LD فقط). «موثّق» وصف للعقد فقط.
+- ضعف ربط داخلي: property-valuation-before-sale (1) ← عولج في draft/growth-20261228-1 (6). عند 3: cancel-rental-contract-ejar وejar-lease-inherited-property وoff-plan-deposit-checks.
+
 ## 2026-11-08 (main عند ed5fe39 — وكيل النمو)
 - 78 صفحة، 75 رابطاً في sitemap. لا ملاحظة على صفحة مفهرسة في العناوين والأوصاف وcanonical وh1 وJSON-LD وFAQPage والروابط وgtag. المقصودة فقط: 404 وpromo-post وpromo-story ورابط كتالوج wa.me/c.
 - ثابت: «حي العليا» نص ظاهر في تذييل index.html ← عولج في draft/growth-20261108-1. الفحص يشمل من الآن النص الظاهر لا JSON-LD فقط.
