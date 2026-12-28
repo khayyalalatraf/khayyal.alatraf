@@ -48,3 +48,11 @@
 | Foursquare (المطالبة بملكية القائمة أو إنشاؤها) | بيانات Foursquare تغذّي تطبيقات وخرائط أخرى؛ توحيد الاسم والجوال والموقع | https://support.foursquare.com/hc/en-us/articles/23646714300444-Claiming-a-listing | بانتظار المالك |
 | الملف العام للأعمال في سناب شات مع الموقع على خريطة سناب | سناب منتشر في السعودية، والملف العام يعرض الموقع والرابط | (لا صفحة مساعدة رسمية ظهرت في البحث؛ أدلة غير رسمية: https://www.itgeared.com/how-to-add-a-business-location-on-snapchat/) — يُتحقق من الخطوات داخل التطبيق | بانتظار المالك |
 - دفعة 2026-10-15 (Apple Business، business.sa، ملف مكتب في منصة مرخّصة، Bing Places، قائمة الوسطاء في إيجار): لا تأكيد بعد من المالك.
+
+## أدلة الأعمال — دفعة 2026-12-28 (دفعة ديسمبر المتأخرة؛ التسجيل بيد المالك، بالبيانات الموحّدة أعلاه؛ مجاني، بلا إعلانات مدفوعة)
+| الدليل | لماذا | المصدر | الحالة |
+|---|---|---|---|
+| HERE WeGo («Suggest an edit» في التطبيق، أو Map Creator، أو بريد دعم HERE) | خرائط HERE تغذّي أنظمة ملاحة في السيارات وتطبيقات أخرى | https://help.here.com/en/support/solutions/articles/24000068345-i-would-like-to-add-or-edit-my-business-info-on-wego-maps-how-can-i-do-that- | بانتظار المالك |
+| Petal Maps (هواوي) | هواتف هواوي منتشرة في المملكة وخرائطها مستقلة عن Google | https://consumer.huawei.com/uk/mobileservices/petalmaps/ (لا صفحة مساعدة رسمية لإضافة نشاط — يُتحقق داخل التطبيق) | بانتظار المالك |
+| TomTom MapShare | TomTom مزوّد خرائط لهواوي؛ تصحيح المكان فيه يصل لتطبيقات تعتمد عليه | https://www.tomtom.com/customers/huawei-and-tomtom/ (يُتحقق من صفحة MapShare الرسمية قبل التسجيل) | بانتظار المالك |
+- دفعتا 2026-10-15 و2026-11-04: لا تأكيد بعد من المالك.
