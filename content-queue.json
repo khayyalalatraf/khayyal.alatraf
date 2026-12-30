@@ -4,14 +4,16 @@
   {
    "slug": "check-property-in-kind-registration",
    "title": "كيف أعرف إن عقاري ضمن التسجيل العيني؟ خطوة بخطوة قبل انتهاء المهلة",
-   "status": "pending",
+   "status": "done",
    "audience": "ملاك",
    "keywords": [
     "كيف اعرف عقاري ضمن التسجيل العيني",
     "المناطق العقارية المعلنة",
     "استعلام التسجيل العيني"
    ],
-   "note": "حملة D-060 (أولوية). المصادر الرسمية فقط: rer.sa (خدمة المناطق العقارية المعلنة)، rega.gov.sa، نظام التسجيل العيني ولائحته في uqn.gov.sa (م35 غرامة لا تتجاوز 100 ألف). المهل كما في _outbox/directives/all-agents-in-kind-campaign.md. اربط in-kind-registration.html. الصيغة «نساعدك» لا «نسجّل»."
+   "note": "حملة D-060 (أولوية). المصادر الرسمية فقط: rer.sa (خدمة المناطق العقارية المعلنة)، rega.gov.sa، نظام التسجيل العيني ولائحته في uqn.gov.sa (م35 غرامة لا تتجاوز 100 ألف). المهل كما في _outbox/directives/all-agents-in-kind-campaign.md. اربط in-kind-registration.html. الصيغة «نساعدك» لا «نسجّل».",
+   "published": "2026-12-30",
+   "draft_branch": "draft/article-check-property-in-kind-registration"
   },
   {
    "slug": "old-deed-in-kind-registration",
