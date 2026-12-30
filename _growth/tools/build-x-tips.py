@@ -21,7 +21,7 @@ ld_bc = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListE
     {"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://khayyal-alatraf.sa/"},
     {"@type": "ListItem", "position": 2, "name": "نصائح من إكس", "item": URL}]}
 ld_page = {"@context": "https://schema.org", "@type": "CollectionPage", "name": TITLE, "url": URL,
-    "about": {"@type": "RealEstateAgent", "name": "خيّال الأطراف العقارية", "url": "https://khayyal-alatraf.sa/",
+    "about": {"@type": "RealEstateAgent", "@id": "https://khayyal-alatraf.sa/#org", "name": "خيّال الأطراف العقارية", "url": "https://khayyal-alatraf.sa/",
               "telephone": "+966530592272", "sameAs": ["https://x.com/khayyalalatraf"]}}
 cards = []
 for o in items:
