@@ -55,3 +55,4 @@ off-plan-deposit-checks
 property-valuation-before-sale
 choose-good-tenant
 check-property-in-kind-registration
+old-deed-in-kind-registration
