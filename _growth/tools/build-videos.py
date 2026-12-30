@@ -39,7 +39,7 @@ for o in items:
     mp4 = B + 'media/videos/' + o['slug'] + '.mp4'
     assert os.path.exists(os.path.join(R, 'media/videos', o['slug'] + '.mp4')), o['slug']
     videos.append({"@type": "VideoObject", "name": o['title'], "description": o['desc'],
-        "uploadDate": o['date'] + "T13:00:00+03:00", "thumbnailUrl": f"https://i.ytimg.com/vi/{o['yt']}/hqdefault.jpg",
+        "uploadDate": o["date"], "thumbnailUrl": f"https://i.ytimg.com/vi/{o['yt']}/hqdefault.jpg",
         "contentUrl": mp4, "embedUrl": f"https://www.youtube.com/embed/{o['yt']}", "inLanguage": "ar",
         "transcript": ' '.join(lines) + (' المرجع: ' + ref if ref else ''),
         "publisher": {"@id": B + "#org"}})
