@@ -2,6 +2,10 @@
 
 الأداة: `python3 -I _growth/tools/tech-audit.py .` من جذر المستودع. تفحص: العنوان وطوله، الوصف وطوله (70–160)، canonical، عدد h1، alt للصور، صحة JSON-LD، التغطية في sitemap والروابط الميتة فيه، الروابط الداخلية المكسورة، روابط واتساب بلا نص معبأ.
 
+## 2026-12-30 مساءً (main عند 90938aa — وكيل النمو)
+- 84 ملف HTML، 81 رابطاً في sitemap. المقصودة فقط.
+- مقالا التسجيل العيني الجديدان بلا رابط من صفحة الخدمة ← عولج في draft/growth-20261230-2. صفحة جديدة videos.html في الفرع نفسه (بعده 85 و82): JSON-LD يمر، H1 واحد، العنوان 57 والوصف 156، gtag وga-disable وcontact_click وCSP موجودة.
+
 ## 2026-12-30 (main عند 84dd394 — وكيل النمو)
 - 82 ملف HTML، 79 رابطاً في sitemap. المقصودة فقط: 404 وpromo-post وpromo-story ورابط كتالوج wa.me/c.
 - جديد: realestateagent_outside_org في in-kind-registration.html وx-tips.html ← عولج في draft/growth-20261230-1 (@id #org).
