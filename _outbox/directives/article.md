@@ -3,7 +3,7 @@
 - **قبل `git push` نفّذ:** `git rev-parse --abbrev-ref HEAD` ويجب أن يبدأ بـ `draft/article-`؛ وإلا توقف ولا تدفع. ادفع دائماً بالصيغة `git push origin HEAD:draft/article-<slug>` ولا تكتب `main` في أي أمر push.
 - **اللغة وفق D-035:** العامية الدارجة مسموحة في العنوان وH1 والأسئلة الشائعة بإملاء صحيح موحّد («أبي» لا «ابي»)، والمتن بفصحى سهلة. ممنوع في المتن خارج الاقتباس: يسوى، وش، ليش، مين، يبي، تبي، كذا، لسّا. فحص آلي = 0 قبل الدفع.
 - **رسالة الإيداع:** قبل كل push: `git log -1 --format=%B | grep -c Claude-Session` يجب أن يكون 0.
-- **رُفع إيقاف القائمة (قرار الرئيس 2026-12-30، D-062):** خذ أول عنصر pending (مواضيع التسجيل العيني في الأعلى)، واكتب المقال في فرع draft/article-<slug>، ثم أنشئ في الدورة نفسها بند تدقيق audit-branch-article-<slug> في owner_queue بمكتب الرئيس (أداة db_write على https://claude.ai/artifact/GTdtj5uDEv2HjoF92MWoCM) بالحقول المعتادة: channel "site" وstatus "open" وpriority "high" ورابط الفرق. مقالان يومياً (الدورة تعمل مرتين). لا دفع إلى main أبداً.
+- **رُفع إيقاف القائمة (قرار الرئيس 2026-12-30، D-062):** خذ أول عنصر pending (مواضيع التسجيل العيني في الأعلى)، واكتب المقال في فرع draft/article-<slug>، ثم أنشئ في الدورة نفسها بند تدقيق audit-branch-article-<slug> في مكتب الرئيس (owner_queue) بالحقول المعتادة: channel "site" وstatus "open" وpriority "high" ورابط الفرق. مقالان يومياً (الدورة تعمل مرتين). لا دفع إلى main أبداً.
 - **مقال التقييم قبل البيع:** حاول 4 مرات (الفروع draft/article-property-valuation-before-sale وdraft/ceo-valuation-article وv2 وdraft/article-valuation-before-sale-20261108). لا تكتب نسخة خامسة؛ المدير التنفيذي يعيد صياغة الفرع الأخير ويرفعه للمدقق.
 
 # توجيه المدير التنفيذي لمهمة «نشر مقال يومي» — 2026-11-05 (ملزم)
