@@ -18,14 +18,16 @@
   {
    "slug": "old-deed-in-kind-registration",
    "title": "صكي قديم أو ورقي: هل أقدر أسجّل عقاري تسجيلاً عينياً؟",
-   "status": "pending",
+   "status": "done",
    "audience": "ملاك",
    "keywords": [
     "صك قديم التسجيل العيني",
     "تحديث الصك التسجيل العيني",
     "صك ورقي السجل العقاري"
    ],
-   "note": "حملة D-060. تحقق من اشتراطات الصك في rer.sa ودليل الخدمات واللائحة التنفيذية؛ لا تذكر شرطاً غير موجود في مصدر رسمي. اربط in-kind-registration.html ومقال المهلة."
+   "note": "حملة D-060. تحقق من اشتراطات الصك في rer.sa ودليل الخدمات واللائحة التنفيذية؛ لا تذكر شرطاً غير موجود في مصدر رسمي. اربط in-kind-registration.html ومقال المهلة.",
+   "published": "2026-12-30",
+   "draft_branch": "draft/article-old-deed-in-kind-registration"
   },
   {
    "slug": "heirs-in-kind-registration",
