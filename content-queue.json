@@ -32,14 +32,16 @@
     {
       "slug": "heirs-in-kind-registration",
       "title": "عقار ورثة ضمن التسجيل العيني: مين يقدّم الطلب وكيف؟",
-      "status": "pending",
+      "status": "done",
       "audience": "ملاك",
       "keywords": [
         "عقار ورثة التسجيل العيني",
         "الورثة السجل العقاري",
         "تسجيل عقار الورثة"
       ],
-      "note": "حملة D-060. من مصادر رسمية فقط (rer.sa، اللائحة التنفيذية لنظام التسجيل العيني). اربط in-kind-registration.html وheirs-property-partnership. الإشارة القانونية بصيغة D-039 فقط."
+      "note": "حملة D-060. من مصادر رسمية فقط (rer.sa، اللائحة التنفيذية لنظام التسجيل العيني). اربط in-kind-registration.html وheirs-property-partnership. الإشارة القانونية بصيغة D-039 فقط.",
+      "published": "2026-12-31",
+      "draft_branch": "draft/article-heirs-in-kind-registration"
     },
     {
       "slug": "earnest-money-buyer-backs-out",
