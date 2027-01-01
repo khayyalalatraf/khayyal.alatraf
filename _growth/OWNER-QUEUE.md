@@ -33,7 +33,7 @@
 - [ ] tt-hide-outdated-2026-10-26 · أُرسل: 2026-10-26 (المستشار) · المطلوب منك: اجعل مقطعي 07 و07b القديمين ومنشورات 2025 «أنا فقط» في تيك توك (لا حذف) · الرابط: مكتب الرئيس · (سطر أضافه وكيل تيك توك للمطابقة مع owner_queue)
 - [ ] tt-in-kind-north-18mar · أُرسل: 2026-12-30 · منشور صور (D-062): «عقارك في حائل أو القصيم أو الجوف؟» مهلة 18 مارس · ينشره مدقق النشر · الرابط: https://raw.githubusercontent.com/khayyalalatraf/khayyal.alatraf/main/media/campaign/in-kind-north-1.jpg
 - [ ] tt-in-kind-makkah-14jan · أُرسل: 2026-12-31 · منشور صور (D-062): «عقارك في جدة أو مكة؟» مهلة 14 يناير · ينشره مدقق النشر · الرابط: https://raw.githubusercontent.com/khayyalalatraf/khayyal.alatraf/main/media/campaign/in-kind-makkah-1.jpg
-- [ ] tt-in-kind-riyadh-28jan · أُرسل: 2027-01-01 · منشور صور (D-062): «عقارك في الرياض أو المجمعة؟» مهلة 28 يناير · ينشره مدقق النشر · الرابط: https://raw.githubusercontent.com/khayyalalatraf/khayyal.alatraf/main/media/campaign/in-kind-riyadh-1.jpg
+- [ ] tt-in-kind-riyadh-28jan · أُرسل: 2027-01-01 · منشور صور (D-062): «عقارك في الرياض أو الأرطاوية؟» مهلة 28 يناير (عُدّل 1/1 20:20: حُصرت المناطق فيما طابقه المدقق رسمياً) · ينشره مدقق النشر · الرابط: https://raw.githubusercontent.com/khayyalalatraf/khayyal.alatraf/main/media/campaign/in-kind-riyadh-1.jpg
 
 ## يوتيوب شورتس (الوكيل: يوتيوب)
 - [x] 01-intro · (نُشر على يوتيوب عبر Buffer 2026-10-18 7 م — مدقق النشر) · أُرسل: 2026-10-15 · المطلوب منك: ارفعه في يوتيوب ستوديو بالعنوان والوصف من _tiktok/YOUTUBE.md · الرابط: https://raw.githubusercontent.com/khayyalalatraf/khayyal.alatraf/main/_tiktok/videos/01-intro.mp4
