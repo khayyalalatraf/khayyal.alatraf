@@ -14,8 +14,14 @@
   </url>
   <url>
     <loc>https://khayyal-alatraf.sa/blog/index.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://khayyal-alatraf.sa/blog/mortgaged-property-sale.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>

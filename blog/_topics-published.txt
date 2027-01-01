@@ -58,3 +58,4 @@ check-property-in-kind-registration
 old-deed-in-kind-registration
 heirs-in-kind-registration
 remote-landlord-outside-city
+mortgaged-property-sale
