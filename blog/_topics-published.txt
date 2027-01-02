@@ -61,3 +61,4 @@ remote-landlord-outside-city
 earnest-money-buyer-backs-out
 mortgaged-property-sale
 verify-deed-before-buying
+electronic-iftragh-remote
